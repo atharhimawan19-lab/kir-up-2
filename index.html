@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ekstrakurikuler KIR — Karya Ilmiah Remaja — SMAN 8 Surabaya</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#14B8A6;--teal-light:#E8FCF9;--teal-mid:#A9F0E5;--teal-glow:rgba(20,184,166,0.28);--rose:#FF5D8F;--rose-light:#FFF0F5;--amber:#FFB347;--amber-light:#FFF6E8;--indigo:#7C3AED;--indigo-light:#F2EBFF;--ink:#141C2B;--ink-mid:#3D4A5C;--ink-soft:#6B7A8E;--surface:#F7FAFB;--white:#FFFFFF;--border:#E2E9EE;--shadow:0 2px 16px rgba(20,184,166,0.14);--shadow-lg:0 8px 40px rgba(20,184,166,0.20);}
+*{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}body{font-family:"Plus Jakarta Sans",sans-serif;background:linear-gradient(135deg,#fff9fc 0%,#f1faff 28%,#f7fff8 58%,#fff5eb 100%);color:var(--ink);min-height:100vh;overflow-x:hidden;position:relative;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(circle at 12% 8%,rgba(20,184,166,0.22) 0%,transparent 22%),radial-gradient(circle at 85% 10%,rgba(255,93,143,0.20) 0%,transparent 20%),radial-gradient(circle at 18% 80%,rgba(124,58,237,0.14) 0%,transparent 24%),radial-gradient(circle at 72% 72%,rgba(255,179,71,0.16) 0%,transparent 18%),radial-gradient(circle at 50% 30%,rgba(255,107,139,0.10) 0%,transparent 16%),radial-gradient(circle at 90% 78%,rgba(20,184,166,0.12) 0%,transparent 18%);} 
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,0.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.16) 1px,transparent 1px);background-size:88px 88px;mask-image:linear-gradient(to bottom,rgba(0,0,0,0.45),transparent 90%);opacity:0.28;animation:driftGrid 16s linear infinite;} 
+.page-sparkles{position:fixed;inset:0;pointer-events:none;z-index:10000;} 
+@keyframes driftGrid{from{transform:translateY(0);}to{transform:translateY(40px);}}
+.page-sparkle{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,1) 0%,rgba(255,255,255,0.45) 30%,transparent 100%);filter:blur(2px);opacity:0.9;mix-blend-mode:screen;animation:twinkle 4s infinite ease-in-out;box-shadow:0 0 18px rgba(255,255,255,0.35);} 
+.falling-star{position:absolute;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.95),transparent);transform:rotate(-25deg);opacity:0;filter:drop-shadow(0 0 8px rgba(255,255,255,0.7));animation:fallStar linear forwards;} 
+.falling-star::before{content:"";position:absolute;left:0;top:-4px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 14px rgba(255,255,255,0.95),0 0 24px rgba(255,179,71,0.8);} 
+@keyframes twinkle{0%,100%{transform:scale(0.75) translateY(0);opacity:0.3;}25%{transform:scale(1) translateY(-3px);opacity:0.65;}50%{transform:scale(1.2) translateY(3px);opacity:1;}75%{transform:scale(0.95) translateY(-2px);opacity:0.65;}} 
+@keyframes fallStar{0%{transform:translate3d(0,-60px,0) rotate(-25deg);opacity:0;}10%{opacity:1;}100%{transform:translate3d(140vw,140vh,0) rotate(-25deg);opacity:0;}}
+@keyframes twinkle{0%,100%{transform:scale(0.75) translateY(0);opacity:0.3;}25%{transform:scale(1) translateY(-3px);opacity:0.65;}50%{transform:scale(1.2) translateY(3px);opacity:1;}75%{transform:scale(0.95) translateY(-2px);opacity:0.65;}}
+.hero-cta::before{content:"";position:absolute;top:0;left:-30%;width:30%;height:100%;background:linear-gradient(120deg,rgba(255,255,255,0.5),rgba(255,255,255,0.12));transform:skewX(-20deg);transition:all 0.5s;opacity:0;}
+.hero-cta:hover::before{left:110%;opacity:0.8;}
+.hero-cta{overflow:hidden;position:relative;}
+.hero::before{content:"";position:absolute;top:12%;right:-80px;width:340px;height:340px;background:radial-gradient(circle,rgba(255,255,255,0.28),transparent 55%);filter:blur(18px);pointer-events:none;animation:orbFloat 6s ease-in-out infinite;}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--rose),var(--amber),var(--indigo));z-index:1000;transition:width 0.1s linear;border-radius:0 2px 2px 0;box-shadow:0 0 10px var(--teal-glow);} 
+@keyframes orbFloat{0%,100%{transform:translateY(0) scale(1);opacity:0.8;}50%{transform:translateY(-16px) scale(1.04);opacity:1;}}
+nav{background:rgba(255,255,255,0.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1.5px solid rgba(14,34,49,0.08);padding:0 5vw;height:64px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;transition:all 0.35s;}
+nav.scrolled{height:54px;box-shadow:0 4px 30px rgba(0,0,0,0.08);background:rgba(255,255,255,0.95);}
+.nav-logo{display:inline-flex;align-items:center;gap:0.7rem;font-family:"DM Serif Display",serif;font-size:1.4rem;color:var(--teal);letter-spacing:-0.5px;text-decoration:none;transition:transform 0.2s;}
+.nav-logo:hover{transform:scale(1.03);}
+.nav-logo-icon{font-size:1.6rem;}
+.nav-logo-text span{color:var(--rose);}
+.nav-links{display:flex;gap:2rem;align-items:center;}
+.nav-links a{text-decoration:none;color:var(--ink-mid);font-weight:500;font-size:0.9rem;transition:all 0.25s ease;position:relative;padding:0.45rem 0.8rem;border-radius:999px;}
+.nav-links a::before{content:"";position:absolute;inset:0;border-radius:999px;background:linear-gradient(90deg,rgba(13,158,138,0.12),rgba(232,75,106,0.10));transform:scale(0.9);opacity:0;transition:all 0.25s ease;z-index:-1;}
+.nav-links a:hover{color:var(--teal);transform:translateY(-2px) scale(1.02);background:rgba(255,255,255,0.7);box-shadow:0 6px 16px rgba(13,158,138,0.12);}
+.nav-links a:hover::before{opacity:1;transform:scale(1);}
+.nav-toggle{display:none;background:transparent;border:none;color:var(--ink);font-size:1.6rem;cursor:pointer;}
+@media(max-width:900px){
+  nav{display:none;}
+}
+.hero{background:linear-gradient(125deg,#0f766e 0%,#14b8a6 22%,#7c3aed 55%,#ff5d8f 82%,#ffb347 100%);background-size:400% 400%;animation:gradientShift 14s ease infinite;padding:80px 5vw 100px;position:relative;overflow:hidden;min-height:75vh;display:flex;align-items:center;} 
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,0.22),transparent 24%),radial-gradient(circle at 80% 70%,rgba(255,255,255,0.16),transparent 28%);pointer-events:none;}
+@keyframes gradientShift{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+.hero-shapes{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
+.hero-shape{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.28) 0%,rgba(255,255,255,0.05) 45%,transparent 100%);box-shadow:0 0 110px rgba(255,255,255,0.22);animation:floatShape linear infinite;}
+@keyframes floatShape{0%{transform:translateY(100vh) rotate(0deg) scale(0.3);opacity:0;}10%{opacity:1;}50%{transform:translateY(40vh) rotate(180deg) scale(1);}90%{opacity:0.75;}100%{transform:translateY(-180px) rotate(360deg) scale(0.3);opacity:0;}}
+.hero-orbit{position:absolute;bottom:-20px;left:10%;width:320px;height:320px;pointer-events:none;}
+.hero-orbit span{position:absolute;display:block;border-radius:50%;border:2px dashed rgba(255,255,255,0.45);box-shadow:0 0 28px rgba(255,255,255,0.16);mix-blend-mode:screen;animation:orbitRotate 16s linear infinite;}
+.hero-orbit span:nth-child(1){width:240px;height:240px;top:40px;left:40px;animation-direction:reverse;}
+.hero-orbit span:nth-child(2){width:180px;height:180px;top:70px;left:70px;animation-duration:22s;}
+.hero-orbit span:nth-child(3){width:120px;height:120px;top:100px;left:100px;animation-duration:18s;}
+@keyframes orbitRotate{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+.hero{cursor:grab;}
+.hero-orbit, .hero-ornaments{transition:transform 0.18s ease-out;will-change:transform;}
+.hero-inner{max-width:780px;position:relative;z-index:2;}
+.hero-badge{display:inline-block;background:rgba(255,255,255,0.18);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.3);color:#fff;font-size:0.78rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:7px 16px;border-radius:24px;margin-bottom:24px;position:relative;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.16);animation:floatSoft 3.8s ease-in-out infinite;}
+
+.hero-badge::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.24),transparent);animation:shimmer 3s infinite;}
+.hero-ornaments{position:absolute;inset:0;pointer-events:none;z-index:1;}
+.hero-ornaments .orb{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,0.24);box-shadow:0 0 26px rgba(255,255,255,0.16);animation:spinSlow 18s linear infinite;}
+.hero-ornaments .orb::before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,0.95);box-shadow:0 0 12px rgba(255,255,255,0.8);top:50%;left:-6px;transform:translateY(-50%);} 
+.hero-ornaments .orb-one{width:220px;height:220px;right:-30px;top:70px;} 
+.hero-ornaments .orb-two{width:300px;height:300px;left:-60px;bottom:-80px;animation-duration:24s;opacity:0.8;} 
+.hero-ornaments .signal{position:absolute;width:120px;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.9),transparent);transform:rotate(-18deg);opacity:0.7;animation:moveSignal 7s ease-in-out infinite;} 
+.hero-ornaments .signal::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.22),transparent);animation:shine 2.4s linear infinite;} 
+.hero-ornaments .signal-one{right:12%;top:28%;} 
+.hero-ornaments .signal-two{left:20%;bottom:24%;transform:rotate(24deg);animation-delay:1.6s;} 
+@keyframes spinSlow{to{transform:rotate(360deg);}} 
+@keyframes moveSignal{0%,100%{transform:translateX(-12px) rotate(-18deg);opacity:0.35;}50%{transform:translateX(18px) rotate(-18deg);opacity:0.9;}} 
+@keyframes shine{0%{transform:translateX(-100%);}100%{transform:translateX(100%);}}
+.hero-motto{display:inline-flex;align-items:center;gap:0.75rem;background:rgba(255,255,255,0.18);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.45);box-shadow:0 18px 40px rgba(0,0,0,0.18);color:#fff;font-size:1.05rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;padding:12px 20px;border-radius:999px;margin-bottom:26px;text-shadow:0 6px 18px rgba(0,0,0,0.18);animation:floatSoft 4.4s ease-in-out infinite 0.3s;} 
+@keyframes floatSoft{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-8px) scale(1.01);}}
+
+.hero-motto::before{content:"“";font-size:1.4rem;line-height:1;opacity:0.8;}
+@keyframes shimmer{0%{left:-100%;}100%{left:100%;}}
+.hero h1{font-family:"DM Serif Display",serif;font-size:clamp(2.2rem,5.5vw,3.8rem);color:#fff;line-height:1.15;margin-bottom:18px;opacity:0;transform:translateY(30px);animation:fadeInUp 0.8s 0.3s forwards;text-shadow:0 6px 24px rgba(0,0,0,0.16);}
+.hero h1 em{font-style:italic;color:#A8F0EB;position:relative;}
+.hero h1 em::after{content:"";position:absolute;bottom:2px;left:0;width:100%;height:3px;background:rgba(168,240,235,0.5);border-radius:2px;transform:scaleX(0);transform-origin:left;animation:underlineGrow 0.6s 1.2s forwards;}
+@keyframes underlineGrow{to{transform:scaleX(1);}}
+.hero p{color:rgba(255,255,255,0.9);font-size:1.08rem;line-height:1.75;max-width:560px;margin-bottom:36px;opacity:0;transform:translateY(20px);animation:fadeInUp 0.8s 0.6s forwards;}
+@keyframes fadeInUp{to{opacity:1;transform:translateY(0);}}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#ffffff 0%,#fdf2f8 100%);color:var(--teal);font-weight:800;font-size:0.95rem;padding:14px 28px;border-radius:50px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,0.16);transition:all 0.3s;position:relative;overflow:hidden;opacity:0;transform:translateY(20px);animation:fadeInUp 0.8s 0.9s forwards, floatSoft 3.8s ease-in-out infinite 1s;}
+.hero-cta:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 14px 34px rgba(0,0,0,0.2);} 
+.hero-cta-secondary{animation:fadeInUp 0.8s 0.9s forwards, floatSoft 4.2s ease-in-out infinite 1.2s;}
+.hero-cta-secondary{background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.35);}
+.hero-cta-secondary:hover{background:rgba(255,255,255,0.28);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;}
+.hero-cta span{position:relative;z-index:1;}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.7s,transform 0.7s;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:0.1s;}.reveal-delay-2{transition-delay:0.2s;}.reveal-delay-3{transition-delay:0.3s;}.reveal-delay-4{transition-delay:0.4s;}
+.section{padding:80px 5vw;}
+.section-motto{background:linear-gradient(135deg,rgba(20,184,166,0.12),rgba(255,93,143,0.10),rgba(124,58,237,0.08));border-radius:30px;box-shadow:0 26px 60px rgba(20,184,166,0.14);margin:0 5vw 40px;position:relative;z-index:1;}
+.section-motto .section-header{max-width:760px;margin:0 auto;}
+.section-motto .section-title{font-size:clamp(2rem,4vw,3.2rem);color:var(--teal);}
+.section-motto .section-description{color:var(--ink);font-size:1.05rem;}
+.section-panel{max-width:860px;margin:36px auto 0;background:#fff;border:1px solid rgba(13,158,138,0.14);border-radius:20px;box-shadow:0 14px 30px rgba(20,184,166,0.08);padding:32px;position:relative;overflow:hidden;} 
+.section-panel::before{display:none;} 
+@keyframes panelGlow{0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}
+.step-list{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:18px;}
+.step-list li{position:relative;padding:18px 18px 18px 60px;background:linear-gradient(135deg,rgba(13,158,138,0.03),rgba(255,255,255,0.95));border-radius:18px;border:1px solid rgba(13,158,138,0.12);font-size:0.98rem;color:var(--ink);line-height:1.7;}
+.step-list li::before{counter-increment:step;content:counter(step);position:absolute;top:50%;left:20px;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--rose));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 10px 24px rgba(13,158,138,0.2);}
+.contact-card{margin-top:28px;padding:24px 24px 18px;background:linear-gradient(135deg,rgba(13,158,138,0.08),rgba(232,75,106,0.08));border-radius:22px;border:1px solid rgba(13,158,138,0.16);}
+.contact-card strong{display:block;margin-bottom:14px;font-size:1rem;color:var(--ink);}
+.contact-list{display:grid;gap:12px;}
+.contact-list a{display:inline-flex;padding:12px 16px;background:#fff;border-radius:16px;color:var(--teal);text-decoration:none;font-weight:600;border:1px solid rgba(13,158,138,0.14);transition:transform 0.2s,box-shadow 0.2s;}
+.contact-list a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,158,138,0.15);}
+#cara .section-header{position:relative;}
+#cara .section-header::after{display:none;}
+#kenapa{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(20,184,166,0.12) 0%,rgba(255,255,255,0.96) 45%,rgba(255,93,143,0.10) 100%);}
+#kenapa::before,#kenapa::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(2px);animation:floatOrb 6s ease-in-out infinite;}
+#kenapa::before{width:180px;height:180px;top:-50px;right:-40px;background:radial-gradient(circle,rgba(13,158,138,0.16),rgba(13,158,138,0.03) 60%,transparent 72%);}
+#kenapa::after{width:220px;height:220px;bottom:-70px;left:-60px;background:radial-gradient(circle,rgba(232,75,106,0.14),rgba(232,75,106,0.02) 55%,transparent 72%);animation-direction:reverse;}
+.section-header::before,.section-header::after{content:"🔬✨";position:relative;font-size:1rem;}
+@keyframes floatOrb{0%,100%{transform:translateY(0) translateX(0);}50%{transform:translateY(-10px) translateX(8px);}}
+.section-header{margin-bottom:48px;position:relative;z-index:1;}
+.section-center{text-align:center;}
+.section-description{color:var(--ink-soft);margin-top:12px;font-size:0.95rem;max-width:720px;line-height:1.75;}
+.section-eyebrow{font-size:0.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:10px;display:inline-flex;align-items:center;gap:10px;padding:6px 12px;border-radius:999px;background:rgba(13,158,138,0.08);box-shadow:0 0 0 rgba(20,184,166,0);animation:pulseBadge 2.6s ease-in-out infinite;} 
+@keyframes pulseBadge{0%,100%{box-shadow:0 0 0 rgba(20,184,166,0);}50%{box-shadow:0 0 12px rgba(20,184,166,0.16);}}
+.section-eyebrow::before{content:"";width:24px;height:2px;background:linear-gradient(90deg,var(--teal),var(--rose));border-radius:1px;}
+.section-title{font-family:"DM Serif Display",serif;font-size:clamp(1.8rem,4vw,2.8rem);color:var(--ink);line-height:1.2;animation:titleGlow 3.2s ease-in-out infinite;} 
+@keyframes titleGlow{0%,100%{text-shadow:0 0 0 rgba(20,184,166,0); }50%{text-shadow:0 0 10px rgba(20,184,166,0.14);} }
+.topics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;position:relative;z-index:1;}
+.topic-card{background:linear-gradient(145deg,rgba(255,255,255,0.94),rgba(245,252,251,0.9));backdrop-filter:blur(14px);border-radius:22px;border:1px solid rgba(13,158,138,0.14);padding:36px;cursor:default;transition:transform 0.18s ease,box-shadow 0.3s,border-color 0.3s;position:relative;overflow:hidden;box-shadow:0 10px 35px rgba(13,158,138,0.08);transform-style:preserve-3d;}
+.topic-card::before{content:"";position:absolute;top:-24px;right:-24px;width:74px;height:74px;border-radius:50%;background:radial-gradient(circle,rgba(13,158,138,0.16),rgba(13,158,138,0.03) 60%,transparent 72%);animation:floatCard 5.4s ease-in-out infinite;opacity:0.85;}
+.topic-card > *{position:relative;z-index:1;}
+.topic-card:hover{box-shadow:0 18px 50px rgba(13,158,138,0.16);border-color:rgba(13,158,138,0.24);transform:translateY(-6px) scale(1.01);} 
+.topic-card{animation:cardEntrance 0.8s ease both;} 
+@keyframes cardEntrance{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);} }
+@keyframes floatCard{0%,100%{transform:translateY(0) translateX(0);}50%{transform:translateY(-8px) translateX(6px);}}
+.topic-icon{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:20px;transition:transform 0.3s;}
+.topic-card:hover .topic-icon{transform:scale(1.1) rotate(-3deg);}
+.icon-teal{background:var(--teal-light);}.icon-rose{background:var(--rose-light);}.icon-amber{background:var(--amber-light);}.icon-indigo{background:var(--indigo-light);}
+.topic-card h3{font-size:1.15rem;font-weight:700;color:var(--ink);margin-bottom:10px;line-height:1.35;}
+.topic-card p{font-size:0.9rem;color:var(--ink-soft);line-height:1.65;}
+.tag{font-size:0.72rem;font-weight:600;padding:4px 12px;border-radius:20px;background:var(--teal-light);color:var(--teal);margin-top:12px;display:inline-block;}
+.tag-rose{background:var(--rose-light);color:var(--rose);}.tag-amber{background:var(--amber-light);color:#C47A10;}.tag-indigo{background:var(--indigo-light);color:var(--indigo);}
+.chat-section{background:linear-gradient(180deg,#f8fcff 0%,#eefcf9 48%,#fff3f7 100%);padding:80px 5vw;position:relative;}
+.chat-container{max-width:780px;margin:0 auto;background:rgba(255,255,255,0.80);border-radius:28px;border:1px solid rgba(255,255,255,0.7);backdrop-filter:blur(18px);overflow:hidden;box-shadow:var(--shadow-lg);transition:box-shadow 0.3s,transform 0.25s;}
+.chat-container:hover{box-shadow:0 18px 60px rgba(13,158,138,0.18);transform:translateY(-3px);}
+.chat-header{background:linear-gradient(135deg,rgba(13,158,138,0.95),#0A7A6D);padding:18px 28px;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden;}
+.chat-header-left{display:flex;align-items:center;gap:14px;}
+.chat-avatar{width:44px;height:44px;background:rgba(255,255,255,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;animation:avatarPulse 3s ease-in-out infinite;}
+@keyframes avatarPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,0.2);}50%{box-shadow:0 0 0 8px rgba(255,255,255,0);}}
+.chat-header-info h3{color:#fff;font-size:1rem;font-weight:700;}
+.chat-header-info p{color:rgba(255,255,255,0.75);font-size:0.8rem;}
+.online-dot{width:8px;height:8px;background:#6EE7B7;border-radius:50%;display:inline-block;margin-right:5px;animation:dotPulse 2s infinite;}
+@keyframes dotPulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.5;transform:scale(0.8);}}
+.clear-chat{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:6px 14px;border-radius:10px;font-size:0.78rem;cursor:pointer;font-weight:600;transition:all 0.2s;}
+.clear-chat:hover{background:rgba(255,255,255,0.25);}
+.chat-messages{height:420px;overflow-y:auto;padding:24px;display:flex;flex-direction:column;gap:16px;background:var(--surface);}
+.chat-messages::-webkit-scrollbar{width:5px;}
+.chat-messages::-webkit-scrollbar-thumb{background:var(--teal-mid);border-radius:3px;}
+.msg{display:flex;gap:10px;animation:msgIn 0.4s cubic-bezier(0.16,1,0.3,1);}
+@keyframes msgIn{from{opacity:0;transform:translateY(12px) scale(0.98);}to{opacity:1;transform:translateY(0) scale(1);}}
+.msg.user{flex-direction:row-reverse;}
+.msg-avatar{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;align-self:flex-end;}
+.bot-avatar{background:var(--teal-light);}.user-avatar{background:var(--rose-light);}
+.msg-bubble{max-width:75%;padding:14px 20px;border-radius:20px;font-size:0.92rem;line-height:1.6;word-wrap:break-word;}
+.bot-bubble{background:var(--white);color:var(--ink);border:1.5px solid var(--border);border-top-left-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,0.03);}
+.user-bubble{background:linear-gradient(135deg,var(--teal),#0A7A6D);color:#fff;border-top-right-radius:4px;}
+.typing-indicator{display:flex;gap:5px;align-items:center;padding:4px 0;}
+.typing-dot{width:7px;height:7px;background:var(--teal);border-radius:50%;animation:typingBounce 1.4s infinite;}
+@keyframes typingBounce{0%,80%,100%{transform:translateY(0);opacity:0.4;}40%{transform:translateY(-6px);opacity:1;}}
+.chat-suggestions{padding:14px 24px;background:var(--white);border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:8px;}
+.suggestion-chip{background:var(--teal-light);color:var(--teal);font-size:0.82rem;font-weight:600;padding:8px 18px;border-radius:24px;border:1.5px solid transparent;cursor:pointer;transition:all 0.25s;}
+.suggestion-chip:hover{color:#fff;background:var(--teal);transform:translateY(-2px) scale(1.02);} 
+.suggestion-chip{animation:chipPop 0.6s ease both;} 
+@keyframes chipPop{0%{opacity:0;transform:translateY(10px);}100%{opacity:1;transform:translateY(0);}}
+.chat-input-area{display:flex;align-items:center;gap:12px;padding:18px 24px;background:var(--white);border-top:1.5px solid var(--border);transition:box-shadow 0.25s ease,border-color 0.25s ease;}
+.chat-input-area.typing{box-shadow:0 0 0 6px rgba(255,93,143,0.14);border-color:rgba(255,93,143,0.22);}
+.chat-input-area.typing #chat-input{border-color:rgba(255,93,143,0.35);}
+#chat-input{flex:1;border:2px solid var(--border);border-radius:50px;padding:13px 26px;font-family:inherit;font-size:0.95rem;color:var(--ink);background:var(--surface);outline:none;transition:all 0.3s;}
+.game-panel{margin:0 auto;max-width:940px;background:linear-gradient(145deg,rgba(255,255,255,0.95),rgba(245,252,251,0.98));border:1px solid rgba(20,184,166,0.15);border-radius:28px;box-shadow:0 26px 60px rgba(20,184,166,0.12);padding:28px;position:relative;overflow:hidden;}
+.game-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at top left,rgba(255,255,255,0.55),transparent 30%),radial-gradient(circle at bottom right,rgba(20,184,166,0.12),transparent 28%);pointer-events:none;}
+.game-topbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px;position:relative;z-index:1;}
+.game-stats{background:rgba(255,255,255,0.82);padding:12px 18px;border-radius:18px;border:1px solid rgba(20,184,166,0.12);font-weight:700;color:var(--ink);}
+.game-button{padding:12px 22px;border:none;border-radius:999px;background:linear-gradient(135deg,var(--teal),#0A7A6D);color:#fff;font-weight:700;cursor:pointer;transition:transform 0.25s,box-shadow 0.25s;}
+.game-button:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(20,184,166,0.22);}
+.star-arena{position:relative;height:280px;background:radial-gradient(circle,rgba(255,255,255,0.92),rgba(240,250,255,0.9));border-radius:22px;border:1px solid rgba(20,184,166,0.14);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,0.6);}
+.star-arena .game-fruit{position:absolute;width:46px;height:46px;background:radial-gradient(circle,rgba(255,255,255,1),rgba(255,245,180,0.9));border-radius:50%;box-shadow:0 0 18px rgba(255,255,255,0.85),0 0 26px rgba(255,181,82,0.35);display:flex;align-items:center;justify-content:center;color:#f59e0b;font-size:1.4rem;cursor:pointer;transition:transform 0.2s,opacity 0.2s;animation:fruitPop 0.45s ease-out;overflow:visible;}
+.star-arena .game-fruit:hover{transform:scale(1.08);}
+.star-arena .game-fruit::before,.star-arena .game-fruit::after{content:"";position:absolute;top:50%;width:20px;height:2px;background:rgba(255,255,255,0.9);transform:translateY(-50%);pointer-events:none;}
+.star-arena .game-fruit::before{left:-8px;transform:translateY(-50%) rotate(-20deg);}
+.star-arena .game-fruit::after{right:-8px;transform:translateY(-50%) rotate(20deg);}
+.star-arena .game-fruit.is-sliced{opacity:0;transform:scale(1.25) rotate(18deg);}
+.star-arena .game-fruit.is-sliced::before{left:-18px;opacity:0;transform:translateY(-50%) rotate(-35deg) scale(0.8);}
+.star-arena .game-fruit.is-sliced::after{right:-18px;opacity:0;transform:translateY(-50%) rotate(35deg) scale(0.8);}
+.star-arena .game-bomb{position:absolute;width:46px;height:46px;background:radial-gradient(circle,rgba(255,255,255,0.8),rgba(255,182,193,0.35));border-radius:50%;box-shadow:0 0 12px rgba(255,255,255,0.35),0 0 20px rgba(255,77,77,0.2);display:flex;align-items:center;justify-content:center;color:rgba(127,29,29,0.8);font-size:1.2rem;cursor:pointer;transition:transform 0.2s,opacity 0.2s;opacity:0.7;pointer-events:auto;}
+.star-arena .game-bomb:hover{transform:scale(1.08);}
+.game-tip{margin-top:18px;color:var(--ink-soft);font-size:0.95rem;text-align:center;}
+@keyframes fruitPop{0%{transform:scale(0.7);opacity:0;}100%{transform:scale(1);opacity:1;}}
+@media(max-width:760px){
+  .game-topbar{flex-direction:column;align-items:stretch;}
+  .game-stats{width:100%;text-align:center;}
+  .game-button{width:100%;}
+}
+#chat-input:focus{border-color:var(--teal);background:var(--white);box-shadow:0 0 0 4px var(--teal-light);}
+.chat-header-info p{transition:color 0.2s ease;}
+.chat-header-info p.typing{color:var(--rose);}
+.chat-header-info p.typing::after{content:" • Kak KIR sedang mengetik...";font-weight:700;letter-spacing:0.02em;}
+#send-btn{width:50px;height:50px;background:linear-gradient(135deg,var(--teal),#0A7A6D);border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;flex-shrink:0;transition:all 0.3s;box-shadow:0 4px 15px rgba(13,158,138,0.3);}
+#send-btn:hover{transform:scale(1.08) rotate(-5deg);} 
+#send-btn{animation:buttonPulse 2.4s ease-in-out infinite;} 
+@keyframes buttonPulse{0%,100%{box-shadow:0 4px 15px rgba(13,158,138,0.3);}50%{box-shadow:0 6px 22px rgba(255,93,143,0.35);}}
+.testi-section{padding:80px 5vw;background:var(--white);}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px;}
+.testi-card{border:1.5px solid rgba(255,255,255,0.72);border-radius:20px;padding:32px 24px;background:rgba(255,255,255,0.82);backdrop-filter:blur(12px);transition:all 0.4s;}
+.testi-card:hover{transform:translateY(-8px) scale(1.01);box-shadow:var(--shadow-lg);} 
+.testi-card{animation:cardEntrance 0.85s ease both;}
+.testi-icon{font-size:2rem;margin-bottom:16px;display:inline-block;}
+.testi-name{font-weight:700;color:var(--teal);margin-top:12px;}
+.testi-role{font-size:0.8rem;color:var(--ink-soft);}
+footer{background:linear-gradient(135deg,#121826 0%,#1f2f45 100%);padding:56px 5vw 72px;color:rgba(255,255,255,0.6);font-size:0.85rem;text-align:center;line-height:2;position:relative;overflow:hidden;} 
+footer::before,footer::after{animation:footerGlow 6s ease-in-out infinite;} 
+@keyframes footerGlow{0%,100%{transform:scale(1);opacity:0.7;}50%{transform:scale(1.08);opacity:1;}}
+footer::before{content:"";position:absolute;left:-20px;bottom:-20px;width:220px;height:220px;background:radial-gradient(circle,rgba(13,158,138,0.18),rgba(13,158,138,0));border-radius:50%;pointer-events:none;}
+footer::after{content:"";position:absolute;right:-10px;top:-10px;width:180px;height:180px;background:radial-gradient(circle,rgba(232,75,106,0.16),rgba(232,75,106,0));border-radius:50%;pointer-events:none;}
+footer strong{color:rgba(255,255,255,0.95);}
+.back-to-top{position:fixed;bottom:30px;right:30px;width:50px;height:50px;background:linear-gradient(135deg,var(--teal),#0A7A6D);color:#fff;border:none;border-radius:50%;cursor:pointer;font-size:1.2rem;display:flex;align-items:center;justify-content:center;z-index:90;opacity:0;transform:translateY(20px);transition:all 0.3s;box-shadow:0 0 0 rgba(20,184,166,0);}
+.back-to-top.visible{opacity:1;transform:translateY(0);animation:backTopPulse 2.2s ease-in-out infinite;}
+.floating-accent{position:fixed;z-index:80;font-size:1.4rem;color:var(--rose);opacity:0.8;animation:floatAccent 4s ease-in-out infinite;pointer-events:none;text-shadow:0 0 14px rgba(255,93,143,0.25);} 
+.floating-accent-one{top:110px;right:30px;} 
+.floating-accent-two{bottom:120px;left:30px;animation-delay:1.2s;} 
+@keyframes floatAccent{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-12px) rotate(8deg);}} 
+@keyframes backTopPulse{0%,100%{box-shadow:0 0 0 rgba(20,184,166,0);}50%{box-shadow:0 0 18px rgba(20,184,166,0.24);}}
+@media(max-width:760px){
+  nav{padding:0 4vw;}
+  .nav-links{position:static;top:auto;right:auto;left:auto;background:transparent;border:none;border-radius:0;flex-direction:column;gap:0.75rem;overflow:visible;max-height:none;opacity:1;pointer-events:auto;box-shadow:none;margin-top:12px;padding:0;}
+  .nav-links a{padding:10px 0;border:none;width:auto;}
+  .nav-toggle{display:none;}
+}
+@media(max-width:600px){
+  .hero{min-height:auto;padding:60px 5vw 70px;}
+  .hero-inner{padding-top:20px;}
+  .hero p{font-size:1rem;max-width:100%;}
+  .hero-actions{justify-content:center;}
+  .hero-cta{width:100%;justify-content:center;}
+  .hero-cta-secondary{width:100%;}
+  .section{padding:60px 5vw;}
+  .section-header{margin-bottom:36px;}
+  .topics-grid{gap:20px;}
+  .topic-card{padding:28px;}
+  .testi-grid{gap:18px;}
+  .chat-container{max-width:100%;}
+  .chat-messages{height:320px;}
+  .chat-input-area{flex-direction:column;align-items:stretch;gap:10px;}
+  #chat-input{width:100%;}
+  #send-btn{width:100%;border-radius:18px;}
+  .chat-suggestions{justify-content:center;}
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<nav id="navbar">
+  <a href="#" class="nav-logo"><span class="nav-logo-icon">🔬</span><span class="nav-logo-text">KIR<span>Squad</span></span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#kenapa">Keunggulan KIR</a>
+    <a href="#kegiatan">Kegiatan</a>
+    <a href="#prestasi">Prestasi</a>
+    <a href="#cara">Cara Daftar</a>
+    <a href="#tanya">Tanya Kami</a>
+  </div>
+  <button class="nav-toggle" id="navToggle">☰</button>
+</nav>
+<div class="floating-accent floating-accent-one">✦</div>
+<div class="floating-accent floating-accent-two">✦</div>
+
+<section class="hero" id="hero">
+  <div class="hero-shapes" id="heroShapes"></div>
+  <div class="hero-orbit"><span></span><span></span><span></span></div>
+  <div class="hero-ornaments" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="signal signal-one"></span>
+    <span class="signal signal-two"></span>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-badge">🔬 Ekstrakurikuler KIR</div>
+    <h1>Karya Ilmiah Remaja<br><em>SMAN 8 Surabaya — pilihan kedua, prestasi pertama</em></h1>
+    <p>KIR (KARYA ILMIAH REMAJA) adalah kegiatan ekstrakurikuler yang membimbing siswa untuk berpikir kritis, meneliti, berkarya, dan menulis secara ilmiah. melalui kir, siswa dapat memperoleh banyak manfaat serta mendapat pendampingan dalam setiap langkah menuju prestasi.</p>
+    <div class="hero-actions">
+      <a href="#tanya" class="hero-cta hero-cta-secondary"><span>💬 Tanya Dulu, Yuk</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-motto" id="motto">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Motto KIR</div>
+    <h2 class="section-title">Berpikir, Meneliti, Berkarya</h2>
+    <p class="section-description">Motto ini menjadi arah semangat kami untuk membentuk peneliti muda yang berani bertanya, kreatif dalam eksperimen, dan konsisten dalam berkarya.</p>
+  </div>
+</section>
+
+<section class="section" id="kenapa">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Keunggulan KIR</div>
+    <h2 class="section-title">Suasana Santai dan Fleksibel — Mendukung Prestasi Akademik</h2>
+    <p class="section-description">Suasana santai dan fleksibel. Mendukung prestasi akademik melalui bimbingan belajar sebaya, menambah pengalaman dan portofolio. Mengasah soft skill seperti komunikasi dan kerja sama tim.</p>
+  </div>
+  <div class="topics-grid">
+    <div class="topic-card reveal reveal-delay-1">
+      <div class="topic-icon icon-teal">🧪</div>
+      <h3>Belajar Meneliti Sejak Dini</h3>
+      <p>Dari ide sederhana sampai jadi karya tulis ilmiah yang utuh — kamu akan dibimbing step by step, nggak langsung disuruh jago sendiri.</p>
+      <span class="tag">Riset</span>
+    </div>
+    <div class="topic-card reveal reveal-delay-2">
+      <div class="topic-icon icon-rose">🏆</div>
+      <h3>Sering Ikut Lomba</h3>
+      <p>KIR rutin ikut lomba karya tulis, LKTI, dan olimpiade penelitian tingkat kota sampai provinsi. Prestasi jadi bekal buat masuk PTN favorit.</p>
+      <span class="tag tag-rose">Lomba</span>
+    </div>
+    <div class="topic-card reveal reveal-delay-3">
+      <div class="topic-icon icon-amber">🎤</div>
+      <h3>Berani Tampil & Presentasi</h3>
+      <p>Skill public speaking dan presentasi kamu bakal terasah lewat sesi presentasi rutin dan simulasi sidang karya ilmiah.</p>
+      <span class="tag tag-amber">Public Speaking</span>
+    </div>
+    <div class="topic-card reveal reveal-delay-4">
+      <div class="topic-icon icon-indigo">🧑‍🤝‍🧑</div>
+      <h3>Circle Baru Seru</h3>
+      <p>Ketemu teman-teman yang sama-sama penasaran sama hal baru. Nggak kaku, banyak diskusi santai sambil ngopi eh ngeteh.</p>
+      <span class="tag tag-indigo">Pertemanan</span>
+    </div>
+    <div class="topic-card reveal reveal-delay-1">
+      <div class="topic-icon icon-teal">📜</div>
+      <h3>Sertifikat & Poin Prestasi</h3>
+      <p>Setiap kegiatan dan lomba yang diikuti bisa jadi portofolio dan sertifikat resmi buat mendukung nilai rapor serta pendaftaran kuliah.</p>
+      <span class="tag">Portofolio</span>
+    </div>
+    <div class="topic-card reveal reveal-delay-2">
+      <div class="topic-icon icon-rose">👩‍🏫</div>
+      <h3>Dibimbing Kakak Pembina</h3>
+      <p>Ada kakak pembina dan alumni yang siap bantu dari nyari ide, nulis proposal, sampai revisi karya tulis. Nggak akan dibiarin bingung sendirian.</p>
+      <span class="tag tag-rose">Bimbingan</span>
+    </div>
+  </div>
+</section>
+
+<section class="testi-section" id="kegiatan">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Kegiatan Rutin</div>
+    <h2 class="section-title">Ngapain Aja Sih di KIR?</h2>
+    <p class="section-description">Kegiatan KIR dirancang santai tapi tetap ningkatin skill riset dan menulis kamu.</p>
+  </div>
+  <div class="testi-grid reveal reveal-delay-1">
+    <div class="testi-card">
+      <div class="testi-icon">💬</div>
+      <h3>DISKUSI</h3>
+      <p>Diskusi santai dengan topik-topik ilmiah yang tetap terarah.</p>
+    </div>
+    <div class="testi-card">
+      <div class="testi-icon">🏆</div>
+      <h3>PELATIHAN</h3>
+      <p>Pelatihan lomba KIR dan teknik presentasi untuk mempersiapkan anggota bertanding.</p>
+    </div>
+    <div class="testi-card">
+      <div class="testi-icon">✍️</div>
+      <h3>MENULIS</h3>
+      <p>Penulisan dan penyusunan karya ilmiah secara terstruktur dan terarah.</p>
+    </div>
+    <div class="testi-card">
+      <div class="testi-icon">⚗️</div>
+      <h3>EKSPERIMEN</h3>
+      <p>Eksperimen dan proyek ilmiah, baik di bidang sains maupun sosial.</p>
+    </div>
+    <div class="testi-card">
+      <div class="testi-icon">📚</div>
+      <h3>BELAJAR</h3>
+      <p>Bimbingan belajar dan berbagi strategi bersama rekan sebaya.</p>
+    </div>
+    <div class="testi-card">
+      <div class="testi-icon">🎯</div>
+      <h3>PENUNJANG</h3>
+      <p>Kegiatan lain yang menunjang prestasi anggota.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="prestasi">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Prestasi</div>
+    <h2 class="section-title">Prestasi Terbaru</h2>
+    <p class="section-description">Beberapa prestasi yang diraih oleh tim dan anggota KIR:</p>
+  </div>
+  <div class="topics-grid">
+    <div class="topic-card reveal reveal-delay-1">
+      <div class="topic-icon icon-rose">🏅</div>
+      <h3>Lima Tim OPSI</h3>
+      <p>Lulus seleksi proposal.</p>
+    </div>
+    <div class="topic-card reveal reveal-delay-2">
+      <div class="topic-icon icon-teal">🏆</div>
+      <h3>EGSA Competition UGM</h3>
+      <p>Meraih skor A+ pada Karya Tulis Ilmiah.</p>
+    </div>
+    <div class="topic-card reveal reveal-delay-3">
+      <div class="topic-icon icon-amber">🥇</div>
+      <h3>ESO Akuntansi HIMKAGI UNDIP</h3>
+      <p>Gold Medal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Registration section removed -->
+
+<section class="section" id="cara">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Cara Pendaftaran</div>
+    <h2 class="section-title">Cara Pendaftaran</h2>
+    <p class="section-description">Bukan sekadar ekskul biasa — KIR adalah ruang penuh makna. Mendisiplinkan waktu tanpa tekanan, tumbuhkan ilmu dalam kebersamaan.</p>
+  </div>
+  <div class="section-center section-panel">
+    <ol class="step-list">
+      <li>Datang ke stand KIR (lokasi kegiatan/stand pameran sekolah).</li>
+      <li>Scan QR code yang tersedia di stand dan isi formulir pendaftaran.</li>
+      <li>Hubungi nomor yang tertera pada Contact Person jika perlu bantuan atau informasi lebih lanjut.</li>
+      <li>Atau datang langsung ke stand KIR untuk mendaftar secara langsung.</li>
+    </ol>
+    <div class="contact-card">
+      <strong>Contact Person:</strong>
+      <div class="contact-list">
+        <a href="https://wa.me/628813582855" target="_blank" rel="noopener">📱 WhatsApp Justin • 0881-3582-855</a>
+        <a href="https://wa.me/62881026893726" target="_blank" rel="noopener">📱 WhatsApp Brian • 0881-0268-93726</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="chat-section" id="tanya">
+  <div class="section-header reveal section-center">
+    <div class="section-eyebrow">Tanya Kami</div>
+    <h2 class="section-title">Masih Bingung? Tanya Kak KIR!</h2>
+    <p class="section-description">Tanyakan apa saja seputar eskul KIR — pendaftaran, kegiatan, prestasi, pembina, karya ilmiah, sampai tips ikut lomba.</p>
+  </div>
+  <div class="chat-container reveal">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-avatar">🤖</div>
+        <div class="chat-header-info">
+          <h3>Kak KIR</h3>
+          <p><span class="online-dot"></span>Siap jawab pertanyaanmu</p>
+        </div>
+      </div>
+      <button class="clear-chat" onclick="clearChat()">🔄 Reset</button>
+    </div>
+    <div class="chat-messages" id="chat-messages"></div>
+    <div class="chat-suggestions" id="suggestions">
+      <button class="suggestion-chip" onclick="sendSuggestion('Apa itu KIR?')"><span>🔬 Apa itu KIR?</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Syarat daftar apa saja?')"><span>📋 Syarat Daftar</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Apa saja kegiatan KIR?')"><span>🧪 Kegiatan KIR</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Apa manfaat ikut KIR?')"><span>🌟 Manfaat KIR</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Apa prestasi KIR?')"><span>🏅 Prestasi</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Siapa pembina KIR?')"><span>👩‍🏫 Pembina</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Bagaimana cara membuat karya ilmiah?')"><span>📝 Karya Ilmiah</span></button>
+      <button class="suggestion-chip" onclick="sendSuggestion('Apakah pemula bisa ikut KIR?')"><span>🚀 Pemula</span></button>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Ketik pertanyaanmu di sini…" autocomplete="off" />
+      <button id="send-btn" onclick="handleSend()">➤</button>
+    </div>
+  </div>
+</section>
+
+<section class="section section-game reveal" id="game">
+  <div class="section-header section-center">
+    <div class="section-eyebrow">Game Interaktif</div>
+    <h2 class="section-title">Fruit Ninja</h2>
+    <p class="section-description">Kumpulkan buah dalam 20 detik dan hindari bom tersembunyi untuk meraih skor terbaik.</p>
+  </div>
+  <div class="game-panel">
+    <div class="game-topbar">
+      <div class="game-stats"><strong>Skor:</strong> <span id="gameScore">0</span></div>
+      <div class="game-stats"><strong>Waktu:</strong> <span id="gameTimer">80</span>s</div>
+      <button class="game-button" id="gameStartBtn">Mulai Game</button>
+    </div>
+    <div class="star-arena" id="starArena" aria-label="Area game fruit ninja"></div>
+    <p class="game-tip">Klik buah 🍎🍌 untuk menambah poin secara santai, dan hindari bom tersembunyi agar skor tetap aman.</p>
+  </div>
+</section>
+
+<footer>
+  <strong>KIR Squad</strong> — Ekstrakurikuler Karya Ilmiah Remaja<br>
+  <em>Yuk, jadi peneliti muda dan tunjukkan karyamu bersama kami!</em>
+</footer>
+
+<script>
+document.addEventListener('scroll', function(){
+  const navbar=document.getElementById('navbar');
+  if(window.scrollY>10){navbar.classList.add('scrolled');}else{navbar.classList.remove('scrolled');}
+  const scrolled=(window.scrollY/(document.body.scrollHeight-window.innerHeight))*100;
+  document.getElementById('scrollProgress').style.width=scrolled+'%';
+  const backToTop=document.getElementById('backToTop');
+  if(window.scrollY>400){backToTop.classList.add('visible');}else{backToTop.classList.remove('visible');}
+});
+
+const revealObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');}
+  });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+
+function createHeroShapes(){
+  const container=document.getElementById('heroShapes');
+  for(let i=0;i<12;i++){
+    const s=document.createElement('div');
+    s.className='hero-shape';
+    const size=28+Math.random()*80;
+    s.style.width=size+'px';s.style.height=size+'px';
+    s.style.left=Math.random()*100+'%';
+    s.style.top=Math.random()*100+'%';
+    s.style.animationDuration=(8+Math.random()*10)+'s';
+    s.style.animationDelay=(Math.random()*6)+'s';
+    s.style.opacity=0.4+Math.random()*0.5;
+    container.appendChild(s);
+  }
+}
+createHeroShapes();
+
+function getAudioContext(){
+  if(window._kirAudioCtx) return window._kirAudioCtx;
+  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  if(!AudioContext) return null;
+  window._kirAudioCtx = new AudioContext();
+  return window._kirAudioCtx;
+}
+
+function playTone(freq=440, duration=0.1, type='sine'){
+  const ctx = getAudioContext();
+  if(!ctx) return;
+  if(ctx.state==='suspended'){ctx.resume();}
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = type;
+  osc.frequency.value = freq;
+  gain.gain.setValueAtTime(0.0001, ctx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.16, ctx.currentTime + 0.01);
+  gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + duration);
+  osc.connect(gain);
+  gain.connect(ctx.destination);
+  osc.start(ctx.currentTime);
+  osc.stop(ctx.currentTime + duration + 0.02);
+}
+
+function playUiSound(kind){
+  if(kind==='click'){playTone(680,0.08,'triangle');}
+  else if(kind==='hover'){playTone(520,0.1,'sine');}
+  else if(kind==='success'){playTone(840,0.1,'square');}
+  else if(kind==='bomb'){playTone(220,0.16,'sawtooth');}
+}
+
+function initSoundEffects(){
+  document.querySelectorAll('button, .nav-links a, .topic-card').forEach(el=>{
+    el.addEventListener('click',()=>playUiSound('click'));
+  });
+  document.querySelectorAll('.topic-card').forEach(card=>{
+    card.addEventListener('mouseenter',()=>playUiSound('hover'));
+  });
+}
+
+function initNavToggle(){
+  const button=document.getElementById('navToggle');
+  const links=document.getElementById('navLinks');
+  button.addEventListener('click',()=>{links.classList.toggle('active');});
+  document.addEventListener('click',e=>{
+    if(!links.contains(e.target) && !button.contains(e.target)){links.classList.remove('active');}
+  });
+}
+initNavToggle();
+initSoundEffects();
+
+function initHeroMotion(){
+  const hero=document.getElementById('hero');
+  const orbit=document.querySelector('.hero-orbit');
+  const ornaments=document.querySelector('.hero-ornaments');
+  if(!hero || !orbit || !ornaments) return;
+  hero.addEventListener('mousemove',e=>{
+    const rect=hero.getBoundingClientRect();
+    const x=(e.clientX-rect.left)/rect.width - 0.5;
+    const y=(e.clientY-rect.top)/rect.height - 0.5;
+    orbit.style.transform=`translate(${x*8}px,${y*8}px)`;
+    ornaments.style.transform=`translate(${x*12}px,${y*12}px)`;
+  });
+  hero.addEventListener('mouseleave',()=>{
+    orbit.style.transform='translate(0,0)';
+    ornaments.style.transform='translate(0,0)';
+  });
+}
+
+function initCardTilt(){
+  document.querySelectorAll('.topic-card').forEach(card=>{
+    card.addEventListener('mousemove',e=>{
+      const rect=card.getBoundingClientRect();
+      const x=(e.clientX-rect.left)/rect.width - 0.5;
+      const y=(e.clientY-rect.top)/rect.height - 0.5;
+      const rotateX = (y * 10).toFixed(2);
+      const rotateY = (x * 10).toFixed(2);
+      card.style.transform=`perspective(900px) rotateX(${-rotateX}deg) rotateY(${rotateY}deg) translateZ(0)`;
+      card.style.boxShadow='0 24px 55px rgba(20,184,166,0.2)';
+    });
+    card.addEventListener('mouseleave',()=>{
+      card.style.transform='translateY(0)';
+      card.style.boxShadow='0 10px 35px rgba(13,158,138,0.08)';
+    });
+  });
+}
+
+initHeroMotion();
+initCardTilt();
+
+function initScrollSpy(){
+  const sections=document.querySelectorAll('section[id]');
+  const links=document.querySelectorAll('.nav-links a');
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        links.forEach(link=>link.classList.toggle('active', link.getAttribute('href')===`#${entry.target.id}`));
+      }
+    });
+  },{threshold:0.5});
+  sections.forEach(section=>observer.observe(section));
+}
+initScrollSpy();
+
+const KB=[
+  {kw:['apa itu kir','kir itu apa','pengertian kir'],r:"<strong>KIR (Karya Ilmiah Remaja)</strong> adalah ekstrakurikuler yang memberi suasana santai dan fleksibel, tetapi tetap mendukung prestasi akademik. Di sini kamu belajar meneliti sejak dini, menulis karya ilmiah, melatih public speaking, dan menambah pengalaman serta portofolio."},
+  {kw:['syarat','daftar apa saja','persyaratan'],r:"Syarat daftar KIR gampang kok:<br>✅ Siswa aktif kelas X atau XI<br>✅ Punya rasa ingin tahu dan mau belajar hal baru<br>✅ Mengisi formulir pendaftaran<br>✅ Siap ikut kegiatan rutin dan latihan<br>Tidak perlu langsung jago, karena semua akan dibimbing step by step."},
+  {kw:['cara daftar','cara pendaftaran','cara mendaftar','how to register'],r:"<strong>Cara Pendaftaran:</strong><ol><li>Datang ke stand KIR di acara/sekitar sekolah.</li><li>Scan QR code yang tersedia di stand dan isi formulir pendaftaran.</li><li>Atau isi formulir lewat tautan yang diberikan oleh panitia.</li><li>Butuh bantuan? Hubungi Contact Person di bawah atau datang langsung ke stand KIR.</li></ol><p><strong>Contact Person:</strong><br><a href='tel:08813582855' style='color:inherit;text-decoration:none;'>0881-3582-855 (Justin)</a><br><a href='tel:0881026893726' style='color:inherit;text-decoration:none;'>0881-0268-93726 (Brian)</a></p>"},
+  {kw:['lomba','kompetisi','lkti','olimpiade'],r:"KIR rutin ikut lomba karya tulis, LKTI, dan olimpiade penelitian. Prestasi dari KIR bisa jadi bekal buat masuk PTN favorit dan memperkuat portofolio akademikmu."},
+  {kw:['manfaat','untung ikut','kenapa harus','keunggulan'],r:"Keunggulan KIR antara lain:<br>✅ Suasana santai dan fleksibel<br>✅ Bimbingan belajar sebaya dan dukungan dari kakak pembina<br>✅ Menambah pengalaman dan portofolio<br>✅ Mengasah soft skill seperti komunikasi dan kerja sama tim<br>✅ Membantu kamu berani tampil dan presentasi"},
+  {kw:['kegiatan','ngapain aja','aktivitas','latihan','rutin'],r:"Kegiatan rutin KIR meliputi <strong>diskusi, pelatihan lomba, menulis karya ilmiah, eksperimen, belajar bersama, dan kegiatan penunjang prestasi</strong>. Semua disusun supaya kamu tetap berkembang tanpa merasa terlalu tegang."},
+  {kw:['prestasi','juara','pencapaian','hasil'],r:"Beberapa prestasi yang ada di halaman ini antara lain <strong>Lima Tim OPSI</strong> yang lulus seleksi proposal, <strong>EGSA Competition UGM</strong> dengan skor A+, dan <strong>ESO Akuntansi HIMKAGI UNDIP</strong> yang meraih Gold Medal."},
+  {kw:['belajar apa','materi','metode penelitian','karya ilmiah','proposal','judul'],r:"Di KIR, kamu belajar mengenali masalah, mencari referensi, menyusun proposal, menulis karya ilmiah, dan mempresentasikan hasilnya. Semua dibimbing step by step supaya kamu nggak bingung dari awal."},
+  {kw:['public speaking','presentasi','berani tampil'],r:"Salah satu fokus KIR adalah melatih kamu untuk berani tampil dan presentasi. Ada sesi latihan presentasi dan simulasi sidang karya ilmiah yang membantu percaya diri."},
+  {kw:['sertifikat','portofolio','nilai rapor'],r:"Setiap kegiatan dan lomba yang diikuti bisa menghasilkan <strong>sertifikat</strong> dan memperkuat <strong>portofolio</strong>mu untuk kebutuhan sekolah, kuliah, dan prestasi akademik."},
+  {kw:['pemula','baru','belum pernah','bisa ikut'],r:"Bisa banget! KIR cocok untuk pemula yang ingin belajar dari nol. Yang penting kamu mau berusaha, terbuka menerima masukan, dan siap mengembangkan kemampuan."},
+  {kw:['halo','hai','hello','siapa kamu'],r:"Halo! 👋 Aku <strong>Kak KIR</strong>, siap bantu jawab pertanyaan tentang pendaftaran, keunggulan KIR, kegiatan rutin, prestasi, pembina, dan karya ilmiah. Yuk tanya apa saja!"},
+  {kw:['pembina','kakak pembina','dibimbing siapa'],r:"Setiap anggota KIR akan dibimbing oleh <strong>guru pembina</strong> dan dibantu oleh <strong>alumni atau pengurus senior</strong> yang sudah berpengalaman. Jadi kamu nggak akan dibiarin bingung sendirian."},
+  {kw:['daftar dimana','link daftar'],r:"Untuk mendaftar, kamu bisa datang ke stand KIR atau menghubungi Contact Person yang ada di halaman ini. Kakak pembina juga bisa membantu memberi instruksi lebih lanjut."}
+];
+
+const cc=document.getElementById('chat-messages');
+
+function initChat(){
+  cc.innerHTML='';
+  appendMessage('bot',"Halo! 👋 Aku <strong>Kak KIR</strong> — siap bantu soal pendaftaran, keunggulan KIR, kegiatan rutin, prestasi, pembina, dan tips ikut lomba. Mau tanya apa hari ini?");
+}
+
+function escapeHtml(str){
+  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;');
+}
+
+function buildFallbackResponse(txt){
+  const l=txt.toLowerCase();
+  const hints=[];
+  if(/daftar|syarat/.test(l)) hints.push('syarat dan cara pendaftaran');
+  if(/kegiatan|latihan|aktivitas/.test(l)) hints.push('kegiatan KIR');
+  if(/prestasi|juara|pencapaian/.test(l)) hints.push('prestasi KIR');
+  if(/pembina|dibimbing/.test(l)) hints.push('pembina dan pendampingan');
+  if(/karya|ilmiah|proposal|judul/.test(l)) hints.push('karya ilmiah dan riset');
+  if(/lomba|kompetisi/.test(l)) hints.push('lomba yang diikuti KIR');
+  const hintText=hints.length?hints.join(', '):'apa itu KIR, syarat daftar, kegiatan, prestasi, pembina, karya ilmiah, atau lomba';
+  return `Pertanyaan menarik! Aku belum punya jawaban pasti untuk itu, coba tanyakan tentang ${hintText}, atau hubungi kakak pembina langsung untuk info lebih detail ya.`;
+}
+
+function setChatHeaderTyping(active){
+  const status=document.querySelector('.chat-header-info p');
+  const chatArea=document.querySelector('.chat-input-area');
+  if(status) status.classList.toggle('typing', active);
+  if(chatArea) chatArea.classList.toggle('typing', active);
+}
+
+function handleSend(){
+  const i=document.getElementById('chat-input');
+  const t=i.value.trim();
+  if(!t) return;
+  setChatHeaderTyping(false);
+  i.value='';
+  appendMessage('user',escapeHtml(t));
+  const tid=appendTyping();
+  setChatHeaderTyping(true);
+  getResp(t, tid);
+}
+
+function getResp(txt, tid){
+  const l=txt.toLowerCase();
+  let r=null;
+  for(const it of KB){
+    if(it.kw.some(k=>l.includes(k))){ r=it.r; break; }
+  }
+  if(!r){ r=buildFallbackResponse(txt); }
+  setTimeout(()=>{
+    removeTyping(tid);
+    setChatHeaderTyping(false);
+    appendMessage('bot',r);
+  }, 500 + Math.random()*500);
+}
+
+function appendMessage(role,html){
+  const d=document.createElement('div');
+  d.className=`msg ${role}`;
+  d.innerHTML=`<div class="msg-avatar ${role}-avatar">${role==='bot'?'🤖':'👤'}</div><div class="msg-bubble ${role}-bubble">${html}</div>`;
+  cc.appendChild(d);cc.scrollTop=cc.scrollHeight;
+}
+
+function appendTyping(){
+  const id='t'+Date.now(),d=document.createElement('div');
+  d.className='msg bot';d.id=id;
+  d.innerHTML='<div class="msg-avatar bot-avatar">🤖</div><div class="msg-bubble bot-bubble"><div class="typing-indicator"><div class="typing-dot"></div><div class="typing-dot" style="animation-delay:0.2s"></div><div class="typing-dot" style="animation-delay:0.4s"></div></div></div>';
+  cc.appendChild(d);cc.scrollTop=cc.scrollHeight;return id;
+}
+
+function removeTyping(id){
+  const el=document.getElementById(id);
+  if(el) el.remove();
+}
+
+function createFallingStar(){
+  const container=document.querySelector('.page-sparkles');
+  if(!container) return;
+  const star=document.createElement('div');
+  star.className='falling-star';
+  const width=40+Math.random()*140;
+  star.style.width=`${width}px`;
+  star.style.left=`${Math.random()*100}%`;
+  star.style.top=`${Math.random()*35}%`;
+  const duration=2.5+Math.random()*3.5;
+  star.style.animationDuration=`${duration}s`;
+  star.style.animationDelay=`${Math.random()*0.8}s`;
+  container.appendChild(star);
+  setTimeout(()=>{if(star.parentNode) star.remove();}, duration*1000+400);
+}
+
+function createPageSparkles(){
+  const container=document.createElement('div');
+  container.className='page-sparkles';
+  for(let i=0;i<16;i++){
+    const s=document.createElement('div');
+    s.className='page-sparkle';
+    const size=8+Math.random()*18;
+    s.style.width=`${size}px`;
+    s.style.height=`${size}px`;
+    s.style.left=`${Math.random()*100}%`;
+    s.style.top=`${Math.random()*100}%`;
+    s.style.animationDuration=`${4+Math.random()*4}s`;
+    s.style.animationDelay=`${Math.random()*3}s`;
+    container.appendChild(s);
+  }
+  document.body.appendChild(container);
+  for(let i=0;i<4;i++){
+    setTimeout(createFallingStar, i*140);
+  }
+}
+
+let lastStarScrollY=0;
+let lastStarSpawn=0;
+function handleScrollStarEffect(){
+  const now=Date.now();
+  const delta=Math.abs(window.scrollY-lastStarScrollY);
+  if(delta>80 && now-lastStarSpawn>180){
+    createFallingStar();
+    lastStarSpawn=now;
+  }
+  lastStarScrollY=window.scrollY;
+}
+
+createPageSparkles();
+window.addEventListener('scroll', handleScrollStarEffect, {passive:true});
+
+function sendSuggestion(t){document.getElementById('chat-input').value=t;handleSend();}
+function clearChat(){initChat();}
+function initGame(){
+  const arena=document.getElementById('starArena');
+  const scoreEl=document.getElementById('gameScore');
+  const timerEl=document.getElementById('gameTimer');
+  const startBtn=document.getElementById('gameStartBtn');
+  let score=0;
+  let timeLeft=80;
+  let interval=null;
+  let spawnInterval=null;
+  let gameActive=false;
+
+  function resetGame(){
+    score=0;
+    timeLeft=80;
+    gameActive=true;
+    scoreEl.textContent=score;
+    timerEl.textContent=timeLeft;
+    arena.innerHTML='';
+    if(interval) clearInterval(interval);
+    if(spawnInterval) clearInterval(spawnInterval);
+    startBtn.textContent='Berlangsung...';
+  }
+
+  function endGame(){
+    gameActive=false;
+    clearInterval(interval);
+    clearInterval(spawnInterval);
+    arena.innerHTML='';
+    startBtn.textContent='Main Lagi';
+    if(score>=10){playUiSound('success');}
+  }
+
+  function createSliceBurst(x,y){
+    const burst=document.createElement('div');
+    burst.className='slice-burst';
+    burst.style.left=`${x}px`;
+    burst.style.top=`${y}px`;
+    for(let i=0;i<6;i++){
+      const p=document.createElement('span');
+      p.className='slice-particle';
+      const dx=(Math.random()*80)-40;
+      const dy=-(Math.random()*70+20);
+      p.style.setProperty('--dx', `${dx}px`);
+      p.style.setProperty('--dy', `${dy}px`);
+      p.style.background=i%2 ? 'rgba(255,255,255,0.95)' : 'rgba(255,193,7,0.95)';
+      burst.appendChild(p);
+    }
+    arena.appendChild(burst);
+    setTimeout(()=>{if(burst.parentNode) burst.remove();}, 400);
+  }
+
+  function spawnStar(){
+    if(!gameActive) return;
+    const item=document.createElement('button');
+    item.type='button';
+    const isBomb=Math.random()<0.5;
+    const fruits=['🍎','🍌','🍇','🍒','🥭'];
+    item.className=isBomb?'game-bomb':'game-fruit';
+    item.innerHTML=isBomb?'💣':`${fruits[Math.floor(Math.random()*fruits.length)]}`;
+    const maxX=arena.clientWidth-50;
+    const maxY=arena.clientHeight-50;
+    item.style.left=Math.max(0,Math.random()*maxX)+'px';
+    item.style.top=Math.max(0,Math.random()*maxY)+'px';
+    item.addEventListener('pointerdown',(e)=>{
+      e.preventDefault();
+      if(!gameActive) return;
+      const rect=item.getBoundingClientRect();
+      const arenaRect=arena.getBoundingClientRect();
+      const x=rect.left-arenaRect.left+rect.width/2;
+      const y=rect.top-arenaRect.top+rect.height/2;
+      if(isBomb){
+        score = Math.max(0, score - 1);
+        scoreEl.textContent = score;
+        playUiSound('bomb');
+      } else {
+        score += 1;
+        scoreEl.textContent = score;
+        playUiSound('success');
+        createSliceBurst(x,y);
+      }
+      item.classList.add('is-sliced');
+      setTimeout(()=>{item.remove();}, 180);
+    });
+    arena.appendChild(item);
+    setTimeout(()=>{if(item.parentNode) item.remove();}, 1800);
+  }
+
+  startBtn.addEventListener('click',()=>{
+    if(!gameActive){
+      resetGame();
+      interval = setInterval(()=>{
+        timeLeft -= 1;
+        timerEl.textContent = timeLeft;
+        if(timeLeft <= 0){
+          endGame();
+        }
+      },1000);
+      spawnInterval = setInterval(spawnStar, 350);
+      spawnStar();
+    }
+  });
+}
+
+const chatInput=document.getElementById('chat-input');
+if(chatInput){
+  chatInput.addEventListener('input',()=>{const active=chatInput.value.trim().length>0;const chatArea=document.querySelector('.chat-input-area');if(chatArea)chatArea.classList.toggle('typing',active);});
+  chatInput.addEventListener('focus',()=>{const active=chatInput.value.trim().length>0;const chatArea=document.querySelector('.chat-input-area');if(chatArea)chatArea.classList.toggle('typing',active);});
+  chatInput.addEventListener('blur',()=>{const chatArea=document.querySelector('.chat-input-area');if(chatArea)chatArea.classList.remove('typing');});
+  chatInput.addEventListener('keypress',e=>{if(e.key==='Enter')handleSend();});
+}
+initChat();
+initGame();
+</script>
+</body>
+</html>
